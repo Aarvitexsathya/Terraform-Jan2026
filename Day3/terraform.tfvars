@@ -1,0 +1,5 @@
+ami_id        = "ami-0c02fb55956c7d316"
+type_instance = "t3.micro"
+cidr_block    = "10.1.0.0/16"
+Name          = "AarviVPC"
+environment   = "dev"
